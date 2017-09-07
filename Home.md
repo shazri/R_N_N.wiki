@@ -17,5 +17,3 @@ Reshape to X-OR to temporal/sequential challenge
 #   1 | 1
 #   1 | 0
 ## .shazri
-
-import copy, n
